@@ -7,7 +7,7 @@
 
 # Welkom bij Mechatorium
 
-Mechatorium is de plek waar ik als docent mijn lesmateriaal en eigen projecten deel. Alles draait om techniek die je zelf kunt bouwen, meten en begrijpen.
+Mechatorium is de plek waar ik projecten deel. Alles draait om techniek die je zelf kunt bouwen, meten en begrijpen.
 
 ## Onderwerpen
 
@@ -15,6 +15,7 @@ Mechatorium is de plek waar ik als docent mijn lesmateriaal en eigen projecten d
 - **Mechatronica**
 - **Robotica**
 - **CAD en engineering**
+- **Besturings Software**
 
 De eerste projecten volgen binnenkort. Je vindt ze straks onder [Repositories](https://github.com/orgs/mechatorium/repositories).
 
