@@ -1,23 +1,25 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mechatorium/.github/main/profile/mechatorium-logo-wit.svg">
-    <img alt="Mechatorium: elektronica, mechatronica, robotica en CAD" src="https://raw.githubusercontent.com/mechatorium/.github/main/profile/mechatorium-logo-kleur.svg" width="520">
+    <img alt="Mechatorium: Rapid Mechatronic Prototyping" src="https://raw.githubusercontent.com/mechatorium/.github/main/profile/mechatorium-logo-kleur.svg" width="520">
   </picture>
 </p>
 
 # Welkom bij Mechatorium
 
-Mechatorium is de plek waar ik projecten deel. Alles draait om techniek die je zelf kunt bouwen, meten en begrijpen.
+Mechatorium is de plek waar ik mijn projecten deel. Alles draait om techniek die je zelf kunt bouwen.
 
-## Onderwerpen
-
+## Onderwerpen 
+**Rapid prototyping in:**
 - **Elektronica**
 - **Mechatronica**
 - **Robotica**
 - **CAD en engineering**
-- **Besturings Software**
 
-De eerste projecten volgen binnenkort. Je vindt ze straks onder [Repositories](https://github.com/orgs/mechatorium/repositories).
+De projecten kun je vinden onder [Repositories](https://github.com/orgs/mechatorium/repositories).
+
+## Onderwijsprojecten
+Mijn onderwijsprojecten kun je vinden op [AvansMechatronica](https://avansmechatronica.github.io/githubio_overzicht/)
 
 ## Vraag of foutje gevonden?
 
